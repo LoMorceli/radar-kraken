@@ -1,0 +1,56 @@
+# Etapa 7: uma vez por dia, confere na SEC compras grandes de diretores (Formulário 4)
+# nas 8 empresas da lista e carteiras novas dos fundos escolhidos (Formulário 13F).
+# Para rodar na mão: aba Actions > Grandes investidores (SEC) > Run workflow.
+
+name: Grandes investidores (SEC)
+
+on:
+  schedule:
+    - cron: "23 11 * * *"  # 11:23 UTC = 08:23 em Brasília (a SEC publica os formulários até a noite anterior)
+  workflow_dispatch:
+
+permissions:
+  contents: write  # para guardar dados/sec_estado.json (o que já foi avisado)
+
+concurrency:
+  group: radar  # a mesma fila do radar, para não gravarem dados ao mesmo tempo
+  cancel-in-progress: false
+
+jobs:
+  sec:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar bibliotecas
+        run: pip install -r requirements.txt
+
+      - name: Conferir a SEC e avisar no Telegram
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m radar.sec
+
+      - name: Guardar o que já foi avisado (só quando algo mudou)
+        run: |
+          git add dados/sec_estado.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Nada mudou: sem commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "SEC: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for tentativa in 1 2 3; do
+            if git pull --rebase --quiet && git push --quiet; then exit 0; fi
+            sleep 5
+          done
+          echo "Não consegui enviar os dados depois de 3 tentativas."
+          exit 1

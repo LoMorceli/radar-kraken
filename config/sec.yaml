@@ -1,0 +1,36 @@
+# Etapa 7: o que os grandes investidores estão fazendo (dados públicos da SEC).
+# O e-mail de contato que a SEC exige NÃO fica aqui: vai no segredo SEC_USER_AGENT.
+
+# Avisar compra de diretor (Formulário 4) só quando o total da compra for pelo menos este valor.
+compra_minima_usd: 1000000
+
+# As 8 empresas da lista. cik = número da empresa na SEC.
+empresas:
+  nvda: {cik: 1045810, nome: NVIDIA, ticker: NVDA}
+  amd: {cik: 2488, nome: AMD, ticker: AMD}
+  googl: {cik: 1652044, nome: Alphabet (Google), ticker: GOOGL}
+  meta: {cik: 1326801, nome: Meta, ticker: META}
+  msft: {cik: 789019, nome: Microsoft, ticker: MSFT}
+  aapl: {cik: 320193, nome: Apple, ticker: AAPL}
+  amzn: {cik: 1018724, nome: Amazon, ticker: AMZN}
+  tsla: {cik: 1318605, nome: Tesla, ticker: TSLA}
+
+# Fundos cuja carteira (Formulário 13F, a cada 3 meses) o radar acompanha. Escolhidos em 30/11/2026.
+fundos:
+  - {cik: 1067983, nome: Berkshire Hathaway}
+  - {cik: 1336528, nome: Pershing Square}
+  - {cik: 1350694, nome: Bridgewater Associates}
+
+# CUSIP = código de cada ação nos formulários 13F. Alphabet tem duas classes (GOOGL e GOOG): somadas.
+cusips:
+  "67066G104": nvda
+  "007903107": amd
+  "02079K305": googl
+  "02079K107": googl
+  "30303M102": meta
+  "594918104": msft
+  "037833100": aapl
+  "023135106": amzn
+  "88160R101": tsla
+  "78462F103": spx
+  "46090E103": ndx
