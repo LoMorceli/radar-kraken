@@ -18,7 +18,8 @@ empresas:
 # Fundos cuja carteira (Formulário 13F, a cada 3 meses) o radar acompanha. Escolhidos em 30/11/2026.
 fundos:
   - {cik: 1067983, nome: Berkshire Hathaway}
-  - {cik: 1336528, nome: Pershing Square}
+  # Desde o 2º trimestre de 2026 a carteira sai pela Pershing Square Inc. (a gestora 1336528 só entrega 13F-NT).
+  - {cik: 2026053, nome: Pershing Square}
   - {cik: 1350694, nome: Bridgewater Associates}
 
 # CUSIP = código de cada ação nos formulários 13F. Alphabet tem duas classes (GOOGL e GOOG): somadas.

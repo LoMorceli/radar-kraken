@@ -191,7 +191,7 @@ def _nome_ativo(id_, config):
     return emp["ticker"] if emp else {"spx": "SPY (ETF do S&P 500)", "ndx": "QQQ (ETF da Nasdaq-100)"}.get(id_, id_.upper())
 
 
-def mensagem_13f(fundo, envio, atual, anterior, config, url):
+def mensagem_13f(fundo, envio, atual, anterior, config, url, primeira=False):
     ref = date.fromisoformat(envio["data_ref"]).strftime("%d/%m/%Y") if envio["data_ref"] else "?"
     entregue = date.fromisoformat(envio["data"]).strftime("%d/%m/%Y")
     linhas = []
@@ -216,7 +216,8 @@ def mensagem_13f(fundo, envio, atual, anterior, config, url):
             linhas.append(f"- {_nome_ativo(id_, config)}: nenhuma ação{mudanca}")
     corpo = "\n".join(linhas) if linhas else "- Nenhuma das 8 empresas da lista nem SPY/QQQ."
     comparacao = "comparando com o trimestre anterior" if anterior is not None else "sem 13F anterior para comparar"
-    return (f"Carteira nova: {fundo['nome']} (Formulário 13F com posição em {ref}, entregue à SEC em {entregue}, "
+    titulo = "Carteira mais recente (começando a acompanhar)" if primeira else "Carteira nova"
+    return (f"{titulo}: {fundo['nome']} (Formulário 13F com posição em {ref}, entregue à SEC em {entregue}, "
             f"{comparacao}).\n{corpo}\nFonte: {url}\n"
             f"O 13F sai até 45 dias depois do fim do trimestre: mostra o que o fundo tinha semanas atrás, "
             f"não o que tem hoje. {FINAL}")
@@ -227,14 +228,22 @@ def checar_13f(config, estado):
     guardado = dict(estado.get("13f", {}))
     mensagens = []
     for fundo in config["fundos"]:
-        lista = [e for e in envios(fundo["cik"]) if e["form"] == "13F-HR"]
+        todos = envios(fundo["cik"])
+        lista = [e for e in todos if e["form"] == "13F-HR"]
+        aviso_nt = next((e for e in todos if e["form"] == "13F-NT"), None)
+        if aviso_nt and (not lista or aviso_nt["data"] > lista[0]["data"]):
+            # 13F-NT: a carteira passou a sair no 13F de outra empresa; o 13F-HR daqui ficou velho
+            print(f"Atenção: {fundo['nome']} (CIK {fundo['cik']}) passou a entregar só 13F-NT; "
+                  f"a carteira sai por outra empresa. Corrija o CIK em config/sec.yaml.", file=sys.stderr)
+            continue
         if not lista or guardado.get(str(fundo["cik"])) == lista[0]["acesso"]:
             continue
         atual = ler_13f(tabela_do_13f(fundo["cik"], lista[0]["acesso"]), config["cusips"])
         anterior = ler_13f(tabela_do_13f(fundo["cik"], lista[1]["acesso"]), config["cusips"]) \
             if len(lista) > 1 else None
         mensagens.append(mensagem_13f(fundo, lista[0], atual, anterior, config,
-                                      pasta_envio(fundo["cik"], lista[0]["acesso"])))
+                                      pasta_envio(fundo["cik"], lista[0]["acesso"]),
+                                      primeira=str(fundo["cik"]) not in guardado))
         guardado[str(fundo["cik"])] = lista[0]["acesso"]
     return mensagens, guardado
 

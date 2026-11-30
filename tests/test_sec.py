@@ -137,12 +137,29 @@ def test_13f_novo_compara_com_o_anterior(sec_falsa):
     mensagens, guardado = sec.checar_13f(CONFIG, {})
     assert guardado == {"1067983": "0002-26-000002"}
     m = mensagens[0]
-    assert m.startswith("Carteira nova: Berkshire Hathaway (Formulário 13F com posição em 30/09/2026, "
+    assert m.startswith("Carteira mais recente (começando a acompanhar): Berkshire Hathaway "
+                        "(Formulário 13F com posição em 30/09/2026, "
                         "entregue à SEC em 14/11/2026, comparando com o trimestre anterior).")
     assert "- AAPL: 200.000.000 ações, US$ 50.000.000.000,00 (-20,0% de ações)" in m
     assert "- NVDA: 5.000.000 ações, US$ 900.000.000,00 (posição nova)" in m
     assert "- SPY (ETF do S&P 500): nenhuma ação (vendeu tudo; tinha 100.000 ações)" in m
     assert m.endswith("Não é recomendação de investimento.")
+
+
+def test_13f_seguinte_e_carteira_nova(sec_falsa):
+    mensagens, _ = sec.checar_13f(CONFIG, {"13f": {"1067983": "0002-26-000001"}})
+    assert mensagens[0].startswith("Carteira nova: Berkshire Hathaway")
+
+
+def test_13f_nt_mais_novo_nao_mostra_carteira_velha(sec_falsa, capsys):
+    paginas, _ = sec_falsa
+    paginas["https://data.sec.gov/submissions/CIK0001067983.json"] = _envios([
+        ("13F-NT", "0002-26-000003", "2026-11-16", "2026-09-30", "primary_doc.xml"),
+        ("13F-HR", "0002-26-000002", "2026-05-15", "2026-03-31", "primary_doc.xml"),
+    ])
+    mensagens, guardado = sec.checar_13f(CONFIG, {})
+    assert mensagens == [] and guardado == {}
+    assert "13F-NT" in capsys.readouterr().err
 
 
 def test_13f_ja_avisado_nao_repete(sec_falsa):
