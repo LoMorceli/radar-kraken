@@ -76,6 +76,20 @@ def bloco_de_codigo(token, pagina):
     raise ErroNotion("a página do Notion não tem bloco de código para receber os preços")
 
 
+def ler(token, pagina):
+    """Lê de volta o JSON que está no bloco de código da página (usado pelo vigia)."""
+    dados = _pedir(requests.get, f"{API}/blocks/{pagina}/children?page_size=100", token)
+    for bloco in dados.get("results", []):
+        if bloco.get("type") == "code":
+            texto = "".join(t.get("plain_text") or t.get("text", {}).get("content", "")
+                            for t in bloco["code"].get("rich_text", []))
+            try:
+                return json.loads(texto)
+            except ValueError:
+                raise ErroNotion("o bloco de código da página do Notion não tem um JSON válido") from None
+    raise ErroNotion("a página do Notion não tem bloco de código para receber os preços")
+
+
 def publicar(dados, token, pagina):
     """Troca o conteúdo do bloco de código da página pelo painel.json compacto."""
     bloco = bloco_de_codigo(token, pagina)

@@ -1,0 +1,66 @@
+# Vigia: confere se o robô e a ponte com o Notion (painel do claude.ai) estão atualizando.
+# Avisa no Telegram quando um problema aparece e quando ele some. Se os preços tiverem
+# mais de 3 horas, dispara uma rodada extra do radar.
+# Para rodar na mão: aba Actions > Vigia do radar > Run workflow.
+
+name: Vigia do radar
+
+on:
+  schedule:
+    - cron: "41 * * * *"  # de hora em hora (o GitHub pode espaçar, como faz com o radar)
+  workflow_dispatch:
+
+permissions:
+  contents: write  # para guardar dados/vigia.json (o que já foi avisado)
+  actions: write   # para disparar uma rodada extra do radar
+
+concurrency:
+  group: radar  # a mesma fila do radar, para não gravarem dados ao mesmo tempo
+  cancel-in-progress: false
+
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar bibliotecas
+        run: pip install -r requirements.txt
+
+      - name: Conferir o radar e a ponte com o Notion
+        id: vigia
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_PAGE_ID: ${{ secrets.NOTION_PAGE_ID }}
+        run: python -m radar.vigia
+
+      - name: Guardar o estado do vigia (só quando mudou)
+        run: |
+          git add dados/vigia.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Nada mudou no estado do vigia: sem commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Vigia: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for tentativa in 1 2 3; do
+            if git pull --rebase --quiet && git push --quiet; then exit 0; fi
+            sleep 5
+          done
+          echo "Não consegui guardar o estado do vigia depois de 3 tentativas."
+          exit 1
+
+      - name: Rodada extra do radar (preços com mais de 3 horas)
+        if: steps.vigia.outputs.disparar_radar == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run radar.yml --ref main -f teste=false
