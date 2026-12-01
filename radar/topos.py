@@ -40,6 +40,8 @@ def calcular_topo(candles_diarios, agora):
         "max_historico_data": _dia(maior_tudo[0]),
         "historico_desde": _dia(candles_diarios[0][0]),
         "dias_de_historico": len(candles_diarios),
+        # fechamento (5º valor do candle) dos últimos 31 dias, para o gráfico e a variação de 7 dias
+        "fechamentos": [[_dia(c[0]), float(c[4])] for c in candles_diarios[-31:]],
     }
 
 
@@ -50,7 +52,8 @@ def obter_topos(agora=None, pasta=PASTA_DADOS, pausa=1.0):
     hoje = agora.date().isoformat()
     if arquivo.exists():
         salvo = json.loads(arquivo.read_text(encoding="utf-8"))
-        if salvo.get("dia_utc") == hoje and all(salvo["ativos"].get(a["id"]) for a in ATIVOS):
+        if salvo.get("dia_utc") == hoje and all((salvo["ativos"].get(a["id"]) or {}).get("fechamentos")
+                                                for a in ATIVOS):
             return salvo
     ativos = {}
     for n, a in enumerate(ATIVOS):

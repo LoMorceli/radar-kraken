@@ -67,3 +67,13 @@ def test_nada_pessoal_no_arquivo(kraken_gravada, tmp_path):
     texto = json.dumps(_gerar(tmp_path)[0], ensure_ascii=False).lower()
     for proibido in ("lorenzo", "@", "carteira", "saldo", "quantidade", "r$"):
         assert proibido not in texto
+
+
+def test_historico_e_variacao_7d():
+    from radar import painel as p
+    fech = [[f"2026-11-{d:02d}", 100.0 + d] for d in range(1, 31)] + [["2026-12-01", 999.0]]
+    h = p.historico_30d(fech, 140.0, "2026-12-01")
+    assert len(h) == 30 and h[-1] == ["2026-12-01", 140.0]  # hoje: último preço, não o candle parcial
+    assert h[0][0] == "2026-11-02"
+    assert p.variacao_7d(h, "2026-12-01") == round((140.0 / 124.0 - 1) * 100, 1)  # contra 24/11
+    assert p.variacao_7d([["2026-12-01", 1.0]], "2026-12-01") is None

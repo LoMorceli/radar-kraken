@@ -9,6 +9,7 @@ Só preços, topos e gatilhos: nenhum dado pessoal (o repositório é público).
 """
 import json
 import sys
+from datetime import date, timedelta
 from urllib.parse import quote
 
 from radar.ativos import ATIVOS, CRIPTO
@@ -35,6 +36,26 @@ def _topo(ativo, topo):
     return topo["max_12m_usd"], "máxima de 12 meses", topo["max_12m_data"]
 
 
+DIAS_GRAFICO = 30
+
+
+def historico_30d(fechamentos, preco, data_preco):
+    """Um preço por dia (dia em UTC): os fechamentos diários da Kraken dos dias anteriores
+    e, no dia de hoje, o último preço desta rodada. Últimos 30 dias."""
+    dias = [[d, p] for d, p in (fechamentos or []) if d < data_preco]
+    dias.append([data_preco, preco])
+    return dias[-DIAS_GRAFICO:]
+
+
+def variacao_7d(historico, data_preco):
+    """Preço de hoje contra o fechamento de 7 dias atrás, em %, com 1 casa (None sem dado)."""
+    alvo = (date.fromisoformat(data_preco) - timedelta(days=7)).isoformat()
+    antes = dict(historico).get(alvo)
+    if not antes:
+        return None
+    return round((historico[-1][1] / antes - 1) * 100, 1)
+
+
 def montar(retrato, topos, resultados):
     gat = {}
     for r in resultados:
@@ -45,8 +66,11 @@ def montar(retrato, topos, resultados):
         p = retrato["ativos"].get(a["id"])
         if p is None:
             continue
-        topo_usd, topo_tipo, topo_data = _topo(a, (topos or {}).get("ativos", {}).get(a["id"]))
+        info_topo = (topos or {}).get("ativos", {}).get(a["id"])
+        topo_usd, topo_tipo, topo_data = _topo(a, info_topo)
         queda = round((1 - p["preco_usd"] / topo_usd) * 100, 1) if topo_usd else None
+        dia_utc = de_iso(retrato["coletado_em_utc"]).date().isoformat()
+        hist = historico_30d((info_topo or {}).get("fechamentos"), p["preco_usd"], dia_utc)
         linha = {
             "id": a["id"],
             "ticker": a["ticker"],
@@ -66,6 +90,8 @@ def montar(retrato, topos, resultados):
             "var_ref_usd": p.get("var_ref_usd"),
             "var_ref_em": p.get("var_ref_em"),
             "var_ref_desc": p.get("var_ref_desc"),
+            "var_7d_pct": variacao_7d(hist, dia_utc),
+            "historico_30d": hist,
             "gatilhos_disparados": [r["regra_id"] for r in gat.get(a["id"], []) if r["disparou"]],
             "gatilhos": [{"regra": r["regra_id"], "tipo": r["tipo"], "disparou": r["disparou"],
                           "limite_usd": r.get("limite_usd"), "falta_pct": r.get("falta_pct"),

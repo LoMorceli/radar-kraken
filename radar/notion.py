@@ -90,6 +90,28 @@ def ler(token, pagina):
     raise ErroNotion("a página do Notion não tem bloco de código para receber os preços")
 
 
+TITULO_BATIMENTO = "Batimento das tarefas do Cowork"
+
+
+def batimentos(token, pagina):
+    """Lê a subpágina "Batimento das tarefas do Cowork": {"cripto": "2026-...Z", "acoes": "..."}.
+    As tarefas do Cowork escrevem ali a hora da última rodada que terminou bem."""
+    filhos = _pedir(requests.get, f"{API}/blocks/{pagina}/children?page_size=100", token)
+    sub = next((b["id"] for b in filhos.get("results", []) if b.get("type") == "child_page"
+                and b["child_page"].get("title") == TITULO_BATIMENTO), None)
+    if not sub:
+        raise ErroNotion(f"não achei a subpágina \"{TITULO_BATIMENTO}\" no Notion")
+    blocos = _pedir(requests.get, f"{API}/blocks/{sub}/children?page_size=100", token)
+    achados = {}
+    for b in blocos.get("results", []):
+        conteudo = b.get(b.get("type"), {})
+        texto = "".join(t.get("plain_text", "") for t in conteudo.get("rich_text", []) or [])
+        for nome in ("cripto", "acoes"):
+            if texto.strip().lower().startswith(nome + ":"):
+                achados[nome] = texto.split(":", 1)[1].strip()
+    return achados
+
+
 def publicar(dados, token, pagina):
     """Troca o conteúdo do bloco de código da página pelo painel.json compacto."""
     bloco = bloco_de_codigo(token, pagina)
