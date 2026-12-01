@@ -11,7 +11,7 @@ import os
 import sys
 from datetime import datetime, timedelta, timezone
 
-from radar import avisar, coletar, kraken, painel, regras, telegram, topos
+from radar import avisar, coletar, kraken, notion, painel, regras, telegram, topos
 
 PUBLICAR_PRECOS_A_CADA = timedelta(minutes=30)
 TEXTO_TESTE = ("Radar Kraken ligado. A partir de agora eu confiro os gatilhos de preço da Kraken "
@@ -44,6 +44,20 @@ def _saida_github(nome, valor):
             f.write(f"{nome}={valor}\n")
 
 
+def publicar_no_notion(dados, cred=None):
+    """Copia o painel para a página do Notion. Uma falha aqui nunca derruba a rodada
+    (os avisos do Telegram são mais importantes): só aparece no registro do GitHub."""
+    cred = cred or notion.credenciais()
+    if not cred:
+        return "não configurado (faltam NOTION_TOKEN e NOTION_PAGE_ID)"
+    try:
+        notion.publicar(dados, *cred)
+    except notion.ErroNotion as erro:
+        print(f"Aviso: não consegui atualizar o Notion: {erro}", file=sys.stderr)
+        return "falhou"
+    return "atualizado"
+
+
 def rodar(teste=False, agora=None, pasta=coletar.PASTA_DADOS):
     agora = agora or datetime.now(timezone.utc).replace(microsecond=0)
     cred = telegram.credenciais()
@@ -61,7 +75,8 @@ def rodar(teste=False, agora=None, pasta=coletar.PASTA_DADOS):
     tops = topos.obter_topos(agora=agora, pasta=pasta)
     resultados = regras.avaliar(retrato, tops, regras.carregar_regras())
     enviados, estado_mudou = avisar.avisar(resultados, pasta, agora, enviar_fn)
-    painel.gravar(retrato, tops, resultados, pasta)  # dados/painel.json, lido pelo painel do claude.ai
+    dados_painel = painel.gravar(retrato, tops, resultados, pasta)  # dados/painel.json
+    no_notion = publicar_no_notion(dados_painel)  # o painel do claude.ai lê os preços de lá
 
     publicar = deve_publicar_precos(antes, agora)
     _saida_github("publicar_precos", "true" if publicar else "false")
@@ -73,6 +88,7 @@ def rodar(teste=False, agora=None, pasta=coletar.PASTA_DADOS):
     if disparados:
         print("Disparados agora: " + ", ".join(f"{r['ticker']} ({r['tipo']})" for r in disparados))
     print(f"Preços vão para o GitHub nesta rodada: {'sim' if publicar else 'não (última publicação há menos de 30 min)'}.")
+    print(f"Preços no Notion (painel do claude.ai): {no_notion}.")
     return 0
 
 

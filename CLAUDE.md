@@ -17,7 +17,7 @@ Hoje o painel é atualizado por uma tarefa agendada do Claude (a cada 2 horas) q
 
 ## Regras que não podem ser quebradas
 1. **Nunca usar chaves de API da Kraken.** Só os endpoints públicos (`/0/public/...`), que não exigem conta. O programa nunca compra, vende ou move dinheiro. Comprar e vender é sempre decisão manual do Lorenzo, no app.
-2. **Nunca colocar segredo no código ou no repositório.** O token do bot do Telegram e o chat_id ficam só em GitHub Secrets (`TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`) e, localmente, em um `.env` listado no `.gitignore`.
+2. **Nunca colocar segredo no código ou no repositório.** O token do bot do Telegram e o chat_id ficam só em GitHub Secrets (`TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`), assim como o token da ponte com o Notion (`NOTION_TOKEN`, `NOTION_PAGE_ID`, autorizada pelo Lorenzo em 01/12/2026) e, localmente, em um `.env` listado no `.gitignore`.
 3. **O repositório é público.** Nada de dado pessoal: sem valores investidos, saldo, nome completo ou e-mail. Só preços, gatilhos e sinais.
 4. **Todo aviso diz o motivo com números e data**, por exemplo: "NVDAx a US$ 129,10, 3% acima da mínima de 20/11 (US$ 125,53). Gatilho: perto da mínima sem notícia ruim nova. Confira as notícias antes de decidir." E sempre termina com "Não é recomendação de investimento."
 5. **Pergunte antes** de adicionar serviço pago, biblioteca pesada ou qualquer coisa que rode fora do GitHub Actions.

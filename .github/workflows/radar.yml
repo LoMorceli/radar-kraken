@@ -42,6 +42,8 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}      # ponte com o painel do claude.ai
+          NOTION_PAGE_ID: ${{ secrets.NOTION_PAGE_ID }}
           TESTE: ${{ github.event_name == 'workflow_dispatch' && inputs.teste }}
         run: |
           if [ "$TESTE" = "true" ]; then
