@@ -24,6 +24,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # a versão mais nova, não a do momento do disparo (senão o vigia lê dados de antes da rodada do radar que acabou de terminar na fila)
 
       - uses: actions/setup-python@v5
         with:
