@@ -20,7 +20,7 @@ Hoje o painel é atualizado por uma tarefa agendada do Claude (a cada 2 horas) q
 2. **Nunca colocar segredo no código ou no repositório.** O token do bot do Telegram e o chat_id ficam só em GitHub Secrets (`TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`), assim como o token da ponte com o Notion (`NOTION_TOKEN`, `NOTION_PAGE_ID`, autorizada pelo Lorenzo em 01/12/2026) e, localmente, em um `.env` listado no `.gitignore`.
 3. **O repositório é público.** Nada de dado pessoal: sem valores investidos, saldo, nome completo ou e-mail. Só preços, gatilhos e sinais.
 4. **Todo aviso diz o motivo com números e data**, por exemplo: "NVDAx a US$ 129,10, 3% acima da mínima de 20/11 (US$ 125,53). Gatilho: perto da mínima sem notícia ruim nova. Confira as notícias antes de decidir." E sempre termina com "Não é recomendação de investimento."
-5. **Pergunte antes** de adicionar serviço pago, biblioteca pesada ou qualquer coisa que rode fora do GitHub Actions.
+5. **Pergunte antes** de adicionar serviço pago, biblioteca pesada ou qualquer coisa que rode fora do GitHub Actions. Já autorizados pelo Lorenzo: a ponte com o Notion (01/12/2026) e o cron-job.org como despertador dos workflows `radar.yml` (a cada 15 min) e `vigia.yml` (a cada hora), via `workflow_dispatch` com um token fine-grained que só tem "Actions: read and write" neste repositório (03/12/2026). O token fica só no cron-job.org, nunca aqui.
 
 ## Stack
 - Python 3.12, só `requests` e `pyyaml` (e `pytest` para testes). Nada de pandas, a não ser que o backtest realmente precise; nesse caso, pergunte antes.
