@@ -65,8 +65,8 @@
    "disparado": false
   },
   "sol:variacao": {
-   "disparado": false,
-   "disparou_em_utc": "2026-12-03T12:30:59Z",
+   "disparado": true,
+   "disparou_em_utc": "2026-12-03T18:15:22Z",
    "ultimo_aviso_utc": "2026-12-03T12:30:59Z"
   },
   "spx:preco": {
