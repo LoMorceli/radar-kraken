@@ -7,9 +7,9 @@
    "disparado": false
   },
   "amd:variacao": {
-   "disparado": false,
-   "disparou_em_utc": "2026-12-04T05:15:27Z",
-   "ultimo_aviso_utc": "2026-12-04T05:15:27Z"
+   "disparado": true,
+   "disparou_em_utc": "2026-12-04T14:00:34Z",
+   "ultimo_aviso_utc": "2026-12-04T14:00:34Z"
   },
   "amzn:preco": {
    "disparado": false
@@ -68,9 +68,9 @@
    "disparado": false
   },
   "nvda:variacao": {
-   "disparado": false,
-   "disparou_em_utc": "2026-12-04T08:00:32Z",
-   "ultimo_aviso_utc": "2026-12-04T06:00:33Z"
+   "disparado": true,
+   "disparou_em_utc": "2026-12-04T14:00:34Z",
+   "ultimo_aviso_utc": "2026-12-04T14:00:34Z"
   },
   "sol:variacao": {
    "disparado": false,
