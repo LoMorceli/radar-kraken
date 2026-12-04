@@ -67,3 +67,8 @@ ativos:
       tipo: pct_abaixo_topo
       pct: 20
       gatilho: QQQx 20% ou mais abaixo da máxima de 12 meses
+  ant:
+    - id: preco
+      tipo: pct_abaixo_topo
+      pct: 20
+      gatilho: ANTx 20% ou mais abaixo da máxima desde a estreia na bolsa, sem notícia ruim própria
