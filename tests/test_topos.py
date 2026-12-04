@@ -36,8 +36,8 @@ def test_usa_a_maxima_diaria_dos_candles_gravados(kraken_gravada, tmp_path):
 
 def test_recalcula_so_uma_vez_por_dia(kraken_gravada, tmp_path):
     topos.obter_topos(agora=GRAVADO_EM, pasta=tmp_path)
-    assert len(kraken_gravada) == 15
+    assert len(kraken_gravada) == 16
     topos.obter_topos(agora=GRAVADO_EM + timedelta(minutes=5), pasta=tmp_path)
-    assert len(kraken_gravada) == 15  # mesmo dia: usou o arquivo
+    assert len(kraken_gravada) == 16  # mesmo dia: usou o arquivo
     topos.obter_topos(agora=GRAVADO_EM + timedelta(days=1), pasta=tmp_path)
-    assert len(kraken_gravada) == 30  # dia novo: recalculou
+    assert len(kraken_gravada) == 32  # dia novo: recalculou

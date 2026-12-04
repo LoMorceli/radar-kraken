@@ -7,7 +7,7 @@ from tests.conftest import carregar, GRAVADO_EM
 from radar.horario import ultimo_fechamento_ny
 
 
-def test_busca_os_15_precos(kraken_gravada):
+def test_busca_os_16_precos(kraken_gravada):
     precos, faltando = kraken.buscar_precos()
     assert faltando == []
     assert set(precos) == {a["id"] for a in ATIVOS}
@@ -47,7 +47,7 @@ def test_ativo_que_some_vai_para_faltando(kraken_gravada, monkeypatch):
 
     monkeypatch.setattr(kraken, "_baixar", sem_tesla)
     precos, faltando = kraken.buscar_precos()
-    assert faltando == ["tsla"] and len(precos) == 14
+    assert faltando == ["tsla"] and len(precos) == 15
 
 
 def _sequencia(monkeypatch, respostas):

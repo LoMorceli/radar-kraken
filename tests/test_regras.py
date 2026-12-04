@@ -166,7 +166,7 @@ def test_avalia_todos_os_ativos_com_dados_gravados(kraken_gravada, tmp_path):
     retrato = coletar.coletar(agora=GRAVADO_EM, pasta=tmp_path)
     tops = topos.obter_topos(agora=GRAVADO_EM, pasta=tmp_path)
     resultados = regras.avaliar(retrato, tops, REGRAS)
-    assert len(resultados) == 15 + 8  # uma variação por ativo + 8 regras de preço
+    assert len(resultados) == 16 + 8  # uma variação por ativo + 8 regras de preço
     spx = next(r for r in resultados if r["id"] == "spx" and r["regra_id"] == "preco")
     assert spx["limite_usd"] == round(tops["ativos"]["spx"]["max_12m_usd"] * 0.9, 4)
     for r in regras.disparados(resultados):

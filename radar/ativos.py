@@ -1,4 +1,4 @@
-"""Os 15 ativos acompanhados, com os mesmos ids do painel do claude.ai."""
+"""Os 16 ativos acompanhados, com os mesmos ids do painel do claude.ai."""
 
 CRIPTO = "cripto"
 XSTOCK = "xstock"
@@ -21,6 +21,8 @@ ATIVOS = [
     {"id": "tsla", "par": "TSLAx/USD", "classe": XSTOCK, "ticker": "TSLAx"},
     {"id": "spx", "par": "SPYx/USD", "classe": XSTOCK, "ticker": "SPYx"},
     {"id": "ndx", "par": "QQQx/USD", "classe": XSTOCK, "ticker": "QQQx"},
+    # Anthropic: na bolsa (Nasdaq: ANT) desde 19/11/2026; na Kraken como ANTx
+    {"id": "ant", "par": "ANTx/USD", "classe": XSTOCK, "ticker": "ANTx", "estreia": "2026-11-19"},
 ]
 
 

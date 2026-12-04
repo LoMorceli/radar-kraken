@@ -33,6 +33,9 @@ def _topo(ativo, topo):
         return None, None, None
     if ativo["classe"] == CRIPTO:
         return topo["max_historico_usd"], "recorde histórico", topo["max_historico_data"]
+    if ativo.get("estreia"):
+        # empresa que abriu capital há menos de um ano (ex.: Anthropic, desde 19/11/2026)
+        return topo["max_12m_usd"], "máxima desde a estreia na bolsa", topo["max_12m_data"]
     return topo["max_12m_usd"], "máxima de 12 meses", topo["max_12m_data"]
 
 

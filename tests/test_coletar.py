@@ -22,10 +22,10 @@ def test_cria_os_arquivos(kraken_gravada, tmp_path):
     assert salvo["coletado_em_utc"] == coletar.iso(GRAVADO_EM)
     assert salvo["coletado_em_brasilia"] == em_brasilia(GRAVADO_EM).isoformat()
     assert salvo["fechamento_ny_utc"] == coletar.iso(ultimo_fechamento_ny(GRAVADO_EM))
-    assert len(salvo["ativos"]) == len(ATIVOS) == 15
+    assert len(salvo["ativos"]) == len(ATIVOS) == 16
     assert "_historico_gravado" not in salvo
     assert retrato["_historico_gravado"] is True
-    assert len(_linhas(tmp_path)) == 15
+    assert len(_linhas(tmp_path)) == 16
 
 
 def test_variacao_das_acoes_e_desde_o_fechamento_de_ny(kraken_gravada, tmp_path):
@@ -49,10 +49,10 @@ def test_historico_uma_vez_por_hora(kraken_gravada, tmp_path):
     coletar.coletar(agora=BASE, pasta=tmp_path)
     segundo = coletar.coletar(agora=BASE + timedelta(minutes=5), pasta=tmp_path)
     assert segundo["_historico_gravado"] is False
-    assert len(_linhas(tmp_path)) == 15
+    assert len(_linhas(tmp_path)) == 16
     coletar.coletar(agora=BASE + timedelta(minutes=60), pasta=tmp_path)
     linhas = _linhas(tmp_path)
-    assert len(linhas) == 30
+    assert len(linhas) == 32
     assert len({l["hora_utc"] for l in linhas}) == 2
 
 
@@ -61,17 +61,17 @@ def test_referencias_sao_guardadas_e_nao_buscadas_a_cada_5_minutos(kraken_gravad
         return [p for e, p in kraken_gravada if e == "OHLC"]
 
     coletar.coletar(agora=BASE, pasta=tmp_path)
-    assert len(ohlc()) == 15  # 10 fechamentos de NY + 5 preços de 24h atrás
+    assert len(ohlc()) == 16  # 11 fechamentos de NY + 5 preços de 24h atrás
     coletar.coletar(agora=BASE + timedelta(minutes=5), pasta=tmp_path)
-    assert len(ohlc()) == 15  # usou os arquivos guardados
+    assert len(ohlc()) == 16  # usou os arquivos guardados
     coletar.coletar(agora=BASE + timedelta(minutes=60), pasta=tmp_path)
-    assert len(ohlc()) == 20  # hora nova: só as 5 criptos de novo
+    assert len(ohlc()) == 21  # hora nova: só as 5 criptos de novo
 
 
-def test_mostra_15_linhas_em_portugues(kraken_gravada, tmp_path, capsys):
+def test_mostra_16_linhas_em_portugues(kraken_gravada, tmp_path, capsys):
     coletar.mostrar(coletar.coletar(agora=GRAVADO_EM, pasta=tmp_path))
     saida = capsys.readouterr().out
     for a in ATIVOS:
         assert f"\n{a['ticker']:<8}" in saida
-    assert "15 de 15 ativos." in saida
+    assert "16 de 16 ativos." in saida
     assert f"{em_brasilia(GRAVADO_EM):%d/%m/%Y %H:%M} (Brasília)" in saida
