@@ -18,7 +18,7 @@
    "disparado": false
   },
   "bnb:variacao": {
-   "disparado": true,
+   "disparado": false,
    "disparou_em_utc": "2026-12-04T01:30:24Z",
    "ultimo_aviso_utc": "2026-12-03T23:30:28Z"
   },
@@ -62,7 +62,9 @@
    "disparado": false
   },
   "nvda:variacao": {
-   "disparado": false
+   "disparado": true,
+   "disparou_em_utc": "2026-12-04T06:00:33Z",
+   "ultimo_aviso_utc": "2026-12-04T06:00:33Z"
   },
   "sol:variacao": {
    "disparado": false,
