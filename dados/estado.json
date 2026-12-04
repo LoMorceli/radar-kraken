@@ -17,6 +17,12 @@
   "amzn:variacao": {
    "disparado": false
   },
+  "ant:preco": {
+   "disparado": false
+  },
+  "ant:variacao": {
+   "disparado": false
+  },
   "bnb:variacao": {
    "disparado": false,
    "disparou_em_utc": "2026-12-04T09:15:25Z",
