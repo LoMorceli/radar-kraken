@@ -7,7 +7,7 @@
    "disparado": false
   },
   "amd:variacao": {
-   "disparado": true,
+   "disparado": false,
    "disparou_em_utc": "2026-12-04T14:00:34Z",
    "ultimo_aviso_utc": "2026-12-04T14:00:34Z"
   },
@@ -31,8 +31,8 @@
    "ultimo_aviso_utc": "2026-12-04T07:15:20Z"
   },
   "btc:variacao": {
-   "disparado": false,
-   "disparou_em_utc": "2026-12-04T16:45:33Z",
+   "disparado": true,
+   "disparou_em_utc": "2026-12-04T21:00:34Z",
    "ultimo_aviso_utc": "2026-12-04T16:45:33Z"
   },
   "eth:variacao": {
@@ -70,7 +70,7 @@
    "disparado": false
   },
   "nvda:variacao": {
-   "disparado": true,
+   "disparado": false,
    "disparou_em_utc": "2026-12-04T14:00:34Z",
    "ultimo_aviso_utc": "2026-12-04T14:00:34Z"
   },
