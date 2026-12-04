@@ -21,7 +21,9 @@
    "disparado": false
   },
   "ant:variacao": {
-   "disparado": false
+   "disparado": true,
+   "disparou_em_utc": "2026-12-04T15:00:44Z",
+   "ultimo_aviso_utc": "2026-12-04T15:00:44Z"
   },
   "bnb:variacao": {
    "disparado": false,
@@ -87,9 +89,9 @@
    "disparado": false
   },
   "xrp:variacao": {
-   "disparado": false,
-   "disparou_em_utc": "2026-12-04T11:00:39Z",
-   "ultimo_aviso_utc": "2026-12-04T07:15:20Z"
+   "disparado": true,
+   "disparou_em_utc": "2026-12-04T15:00:44Z",
+   "ultimo_aviso_utc": "2026-12-04T15:00:44Z"
   }
  }
 }
