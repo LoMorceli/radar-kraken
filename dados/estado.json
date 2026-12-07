@@ -7,7 +7,7 @@
    "disparado": false
   },
   "amd:variacao": {
-   "disparado": true,
+   "disparado": false,
    "disparou_em_utc": "2026-12-07T16:15:22Z",
    "ultimo_aviso_utc": "2026-12-07T13:00:35Z"
   },
