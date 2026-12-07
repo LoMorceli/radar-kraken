@@ -89,8 +89,8 @@
    "disparado": false
   },
   "xrp:variacao": {
-   "disparado": false,
-   "disparou_em_utc": "2026-12-07T08:45:24Z",
+   "disparado": true,
+   "disparou_em_utc": "2026-12-07T11:30:28Z",
    "ultimo_aviso_utc": "2026-12-07T06:30:26Z"
   }
  }
