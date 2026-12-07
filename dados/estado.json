@@ -70,9 +70,9 @@
    "disparado": false
   },
   "nvda:variacao": {
-   "disparado": false,
-   "disparou_em_utc": "2026-12-05T17:00:30Z",
-   "ultimo_aviso_utc": "2026-12-05T13:00:31Z"
+   "disparado": true,
+   "disparou_em_utc": "2026-12-07T12:30:27Z",
+   "ultimo_aviso_utc": "2026-12-07T12:30:27Z"
   },
   "sol:variacao": {
    "disparado": false,
