@@ -26,17 +26,17 @@
    "ultimo_aviso_utc": "2026-12-04T15:00:44Z"
   },
   "bnb:variacao": {
-   "disparado": true,
+   "disparado": false,
    "disparou_em_utc": "2026-12-06T23:00:32Z",
    "ultimo_aviso_utc": "2026-12-06T23:00:32Z"
   },
   "btc:variacao": {
-   "disparado": true,
+   "disparado": false,
    "disparou_em_utc": "2026-12-06T23:00:32Z",
    "ultimo_aviso_utc": "2026-12-06T20:00:35Z"
   },
   "eth:variacao": {
-   "disparado": true,
+   "disparado": false,
    "disparou_em_utc": "2026-12-06T23:00:32Z",
    "ultimo_aviso_utc": "2026-12-06T23:00:32Z"
   },
