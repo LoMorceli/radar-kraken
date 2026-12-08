@@ -58,7 +58,7 @@
    "ultimo_aviso_utc": "2026-12-03T12:30:59Z"
   },
   "msft:variacao": {
-   "disparado": true,
+   "disparado": false,
    "disparou_em_utc": "2026-12-08T19:30:27Z",
    "ultimo_aviso_utc": "2026-12-08T19:30:27Z"
   },
