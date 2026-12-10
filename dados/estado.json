@@ -74,9 +74,9 @@
    "ultimo_aviso_utc": "2026-12-10T15:15:26Z"
   },
   "nvda:variacao": {
-   "disparado": false,
-   "disparou_em_utc": "2026-12-07T16:15:22Z",
-   "ultimo_aviso_utc": "2026-12-07T12:30:27Z"
+   "disparado": true,
+   "disparou_em_utc": "2026-12-10T18:00:45Z",
+   "ultimo_aviso_utc": "2026-12-10T18:00:45Z"
   },
   "sol:variacao": {
    "disparado": false,
