@@ -31,7 +31,7 @@
    "ultimo_aviso_utc": "2026-12-06T23:00:32Z"
   },
   "btc:variacao": {
-   "disparado": true,
+   "disparado": false,
    "disparou_em_utc": "2026-12-10T23:00:35Z",
    "ultimo_aviso_utc": "2026-12-10T23:00:35Z"
   },
@@ -79,12 +79,12 @@
    "ultimo_aviso_utc": "2026-12-10T18:00:45Z"
   },
   "sol:variacao": {
-   "disparado": true,
+   "disparado": false,
    "disparou_em_utc": "2026-12-10T23:00:35Z",
    "ultimo_aviso_utc": "2026-12-10T23:00:35Z"
   },
   "spx:preco": {
-   "disparado": true,
+   "disparado": false,
    "disparou_em_utc": "2026-12-10T21:30:30Z",
    "ultimo_aviso_utc": "2026-12-10T21:30:30Z"
   },
