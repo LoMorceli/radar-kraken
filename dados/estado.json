@@ -41,7 +41,9 @@
    "ultimo_aviso_utc": "2026-12-09T15:00:39Z"
   },
   "googl:preco": {
-   "disparado": false
+   "disparado": true,
+   "disparou_em_utc": "2026-12-11T00:30:31Z",
+   "ultimo_aviso_utc": "2026-12-11T00:30:31Z"
   },
   "googl:variacao": {
    "disparado": false
