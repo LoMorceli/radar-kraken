@@ -43,7 +43,7 @@ def test_arquivo_tem_as_regras_do_painel():
     for a in ATIVOS:
         var = regra(a["id"], "variacao")
         assert var["pct"] == (7 if a["classe"] == CRIPTO else 5)
-    assert regra("nvda", "preco")["referencia_usd"] == 125.53 and regra("nvda", "preco")["pct"] == 3
+    assert regra("nvda", "preco")["referencia_usd"] == 124.99 and regra("nvda", "preco")["pct"] == 3
     limites = {i: regra(i, "preco")["valor_usd"] for i in ("googl", "meta", "msft", "aapl", "amzn")}
     assert limites == {"googl": 270, "meta": 580, "msft": 475, "aapl": 320, "amzn": 245}
     assert regra("spx", "preco")["tipo"] == regra("ndx", "preco")["tipo"] == "pct_abaixo_topo"
@@ -89,21 +89,21 @@ def test_mensagem_abaixo_de():
 # ---------- até 3% acima da mínima (NVDA) ----------
 
 def test_nvda_ate_3_pct_acima_da_minima():
-    limite = 125.53 * 1.03  # US$ 129,2959
-    assert avaliar("nvda", "preco", ativo("NVDAx", 129.29))["disparou"] is True
-    assert avaliar("nvda", "preco", ativo("NVDAx", 129.30))["disparou"] is False
+    limite = 124.99 * 1.03  # US$ 128,7397 (mínima da NVDAx na Kraken em 20/11/2026)
+    assert avaliar("nvda", "preco", ativo("NVDAx", 128.73))["disparou"] is True
+    assert avaliar("nvda", "preco", ativo("NVDAx", 128.74))["disparou"] is False
     assert avaliar("nvda", "preco", ativo("NVDAx", 154.28))["disparou"] is False
     assert avaliar("nvda", "preco", ativo("NVDAx", 120.00))["disparou"] is True  # abaixo da mínima também
     assert avaliar("nvda", "preco", ativo("NVDAx", 150))["limite_usd"] == round(limite, 4)
 
 
 def test_mensagem_do_exemplo_do_claude_md():
-    r = avaliar("nvda", "preco", ativo("NVDAx", 129.10))
-    assert r["motivo"].startswith("NVDAx a US$ 129,10, 2,8% acima da mínima de 20/11/2026 (US$ 125,53).")
+    r = avaliar("nvda", "preco", ativo("NVDAx", 128.50))
+    assert r["motivo"].startswith("NVDAx a US$ 128,50, 2,8% acima da mínima de 20/11/2026 na Kraken (US$ 124,99).")
     assert "Gatilho: perto da mínima sem notícia ruim nova." in r["motivo"]
     termina_certo(r["motivo"])
     abaixo = avaliar("nvda", "preco", ativo("NVDAx", 120.00))
-    assert "4,4% abaixo da mínima de 20/11/2026" in abaixo["motivo"]
+    assert "4,0% abaixo da mínima de 20/11/2026 na Kraken" in abaixo["motivo"]
 
 
 # ---------- % abaixo da máxima de 12 meses (SPYx, QQQx) ----------
