@@ -96,9 +96,9 @@
    "disparado": false
   },
   "tsla:variacao": {
-   "disparado": false,
-   "disparou_em_utc": "2026-12-07T12:00:49Z",
-   "ultimo_aviso_utc": "2026-12-07T12:00:49Z"
+   "disparado": true,
+   "disparou_em_utc": "2026-12-14T14:45:35Z",
+   "ultimo_aviso_utc": "2026-12-14T14:45:35Z"
   },
   "xrp:variacao": {
    "disparado": false,
