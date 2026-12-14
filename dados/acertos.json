@@ -1,5 +1,5 @@
 {
- "calculado_em_utc": "2026-12-07T08:30:18Z",
+ "calculado_em_utc": "2026-12-14T14:26:54Z",
  "conta": "se tivesse comprado no preço do sinal",
  "prazos_dias": [
   7,
@@ -8,20 +8,20 @@
  ],
  "resumo": {
   "7": {
-   "com_resultado": 0,
-   "aguardando": 38,
-   "no_positivo": 0,
-   "media_pct": null
+   "com_resultado": 42,
+   "aguardando": 21,
+   "no_positivo": 8,
+   "media_pct": -4.58
   },
   "30": {
    "com_resultado": 0,
-   "aguardando": 38,
+   "aguardando": 63,
    "no_positivo": 0,
    "media_pct": null
   },
   "90": {
    "com_resultado": 0,
-   "aguardando": 38,
+   "aguardando": 63,
    "no_positivo": 0,
    "media_pct": null
   }
@@ -37,7 +37,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 51859.1,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 46866.6,
+     "var_pct": -9.63
+    }
+   }
   },
   {
    "chave": "2026-12-03T12:30:59Z|eth|variacao",
@@ -49,7 +54,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 1510.68,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 1447.88,
+     "var_pct": -4.16
+    }
+   }
   },
   {
    "chave": "2026-12-03T12:30:59Z|sol|variacao",
@@ -61,7 +71,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 63.08,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 57.94,
+     "var_pct": -8.15
+    }
+   }
   },
   {
    "chave": "2026-12-03T12:30:59Z|xrp|variacao",
@@ -73,7 +88,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 0.85778,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 0.78022,
+     "var_pct": -9.04
+    }
+   }
   },
   {
    "chave": "2026-12-03T12:30:59Z|bnb|variacao",
@@ -85,7 +105,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 504.85,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 440.22,
+     "var_pct": -12.8
+    }
+   }
   },
   {
    "chave": "2026-12-03T12:30:59Z|msft|preco",
@@ -97,7 +122,12 @@
    "tipo": "abaixo_de",
    "sentido": "",
    "preco_usd": 457.46,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 440.71,
+     "var_pct": -3.66
+    }
+   }
   },
   {
    "chave": "2026-12-03T16:00:39Z|amd|variacao",
@@ -109,7 +139,12 @@
    "tipo": "variacao",
    "sentido": "alta",
    "preco_usd": 482.73,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 404.08,
+     "var_pct": -16.29
+    }
+   }
   },
   {
    "chave": "2026-12-03T19:30:29Z|sol|variacao",
@@ -121,7 +156,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 66.48,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 57.94,
+     "var_pct": -12.85
+    }
+   }
   },
   {
    "chave": "2026-12-03T21:45:25Z|xrp|variacao",
@@ -133,7 +173,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 0.86914,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 0.78022,
+     "var_pct": -10.23
+    }
+   }
   },
   {
    "chave": "2026-12-03T23:30:28Z|bnb|variacao",
@@ -145,7 +190,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 518.4,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 440.22,
+     "var_pct": -15.08
+    }
+   }
   },
   {
    "chave": "2026-12-04T05:15:27Z|amd|variacao",
@@ -157,7 +207,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 463.93,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 420.42,
+     "var_pct": -9.38
+    }
+   }
   },
   {
    "chave": "2026-12-04T06:00:33Z|nvda|variacao",
@@ -169,7 +224,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 142.79,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 127.83,
+     "var_pct": -10.48
+    }
+   }
   },
   {
    "chave": "2026-12-04T07:15:20Z|xrp|variacao",
@@ -181,7 +241,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 0.83649,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 0.77409,
+     "var_pct": -7.46
+    }
+   }
   },
   {
    "chave": "2026-12-04T07:15:20Z|bnb|variacao",
@@ -193,7 +258,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 504.83,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 445.42,
+     "var_pct": -11.77
+    }
+   }
   },
   {
    "chave": "2026-12-04T14:00:34Z|nvda|variacao",
@@ -205,7 +275,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 139.84,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 127.83,
+     "var_pct": -8.59
+    }
+   }
   },
   {
    "chave": "2026-12-04T14:00:34Z|amd|variacao",
@@ -217,7 +292,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 464.66,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 420.42,
+     "var_pct": -9.52
+    }
+   }
   },
   {
    "chave": "2026-12-04T15:00:44Z|xrp|variacao",
@@ -229,7 +309,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 0.81251,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 0.77409,
+     "var_pct": -4.73
+    }
+   }
   },
   {
    "chave": "2026-12-04T15:00:44Z|ant|variacao",
@@ -241,7 +326,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 113.82,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 121.14,
+     "var_pct": 6.43
+    }
+   }
   },
   {
    "chave": "2026-12-04T16:45:33Z|btc|variacao",
@@ -253,7 +343,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 50591.2,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 46932.7,
+     "var_pct": -7.23
+    }
+   }
   },
   {
    "chave": "2026-12-04T18:45:25Z|sol|variacao",
@@ -265,7 +360,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 62.82,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 57.29,
+     "var_pct": -8.8
+    }
+   }
   },
   {
    "chave": "2026-12-04T21:15:19Z|bnb|variacao",
@@ -277,7 +377,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 474.2,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 445.42,
+     "var_pct": -6.07
+    }
+   }
   },
   {
    "chave": "2026-12-04T22:00:43Z|eth|variacao",
@@ -289,7 +394,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 1499.37,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 1448.8,
+     "var_pct": -3.37
+    }
+   }
   },
   {
    "chave": "2026-12-05T10:30:28Z|xrp|variacao",
@@ -301,7 +411,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 0.74675,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 0.77718,
+     "var_pct": 4.07
+    }
+   }
   },
   {
    "chave": "2026-12-05T13:00:31Z|nvda|variacao",
@@ -313,7 +428,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 131.3,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 127.5,
+     "var_pct": -2.89
+    }
+   }
   },
   {
    "chave": "2026-12-05T23:30:26Z|btc|variacao",
@@ -325,7 +445,12 @@
    "tipo": "variacao",
    "sentido": "queda",
    "preco_usd": 42578.2,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 47602.1,
+     "var_pct": 11.8
+    }
+   }
   },
   {
    "chave": "2026-12-06T02:15:25Z|sol|variacao",
@@ -337,7 +462,12 @@
    "tipo": "variacao",
    "sentido": "alta",
    "preco_usd": 58.96,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 57.43,
+     "var_pct": -2.59
+    }
+   }
   },
   {
    "chave": "2026-12-06T12:30:29Z|sol|variacao",
@@ -349,7 +479,12 @@
    "tipo": "variacao",
    "sentido": "alta",
    "preco_usd": 60.47,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 57.43,
+     "var_pct": -5.03
+    }
+   }
   },
   {
    "chave": "2026-12-06T12:45:22Z|btc|variacao",
@@ -361,7 +496,12 @@
    "tipo": "variacao",
    "sentido": "alta",
    "preco_usd": 47012.0,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 47570.5,
+     "var_pct": 1.19
+    }
+   }
   },
   {
    "chave": "2026-12-06T13:00:32Z|eth|variacao",
@@ -373,7 +513,12 @@
    "tipo": "variacao",
    "sentido": "alta",
    "preco_usd": 1432.0,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 1469.16,
+     "var_pct": 2.59
+    }
+   }
   },
   {
    "chave": "2026-12-06T13:00:32Z|xrp|variacao",
@@ -385,7 +530,12 @@
    "tipo": "variacao",
    "sentido": "alta",
    "preco_usd": 0.77427,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 0.78535,
+     "var_pct": 1.43
+    }
+   }
   },
   {
    "chave": "2026-12-06T13:00:32Z|bnb|variacao",
@@ -397,7 +547,12 @@
    "tipo": "variacao",
    "sentido": "alta",
    "preco_usd": 455.95,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 449.36,
+     "var_pct": -1.45
+    }
+   }
   },
   {
    "chave": "2026-12-06T20:00:35Z|btc|variacao",
@@ -409,7 +564,12 @@
    "tipo": "variacao",
    "sentido": "alta",
    "preco_usd": 46656.8,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 47570.5,
+     "var_pct": 1.96
+    }
+   }
   },
   {
    "chave": "2026-12-06T23:00:32Z|eth|variacao",
@@ -421,7 +581,12 @@
    "tipo": "variacao",
    "sentido": "alta",
    "preco_usd": 1427.58,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 1469.16,
+     "var_pct": 2.91
+    }
+   }
   },
   {
    "chave": "2026-12-06T23:00:32Z|sol|variacao",
@@ -433,7 +598,12 @@
    "tipo": "variacao",
    "sentido": "alta",
    "preco_usd": 60.65,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 57.43,
+     "var_pct": -5.31
+    }
+   }
   },
   {
    "chave": "2026-12-06T23:00:32Z|bnb|variacao",
@@ -445,7 +615,12 @@
    "tipo": "variacao",
    "sentido": "alta",
    "preco_usd": 455.79,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 449.36,
+     "var_pct": -1.41
+    }
+   }
   },
   {
    "chave": "2026-12-07T04:30:36Z|btc|variacao",
@@ -457,7 +632,12 @@
    "tipo": "variacao",
    "sentido": "alta",
    "preco_usd": 47258.5,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 46808.0,
+     "var_pct": -0.95
+    }
+   }
   },
   {
    "chave": "2026-12-07T05:15:22Z|eth|variacao",
@@ -469,7 +649,12 @@
    "tipo": "variacao",
    "sentido": "alta",
    "preco_usd": 1491.87,
-   "depois": {}
+   "depois": {
+    "7": {
+     "preco_usd": 1455.58,
+     "var_pct": -2.43
+    }
+   }
   },
   {
    "chave": "2026-12-07T06:30:26Z|xrp|variacao",
@@ -481,6 +666,331 @@
    "tipo": "variacao",
    "sentido": "alta",
    "preco_usd": 0.79203,
+   "depois": {
+    "7": {
+     "preco_usd": 0.77391,
+     "var_pct": -2.29
+    }
+   }
+  },
+  {
+   "chave": "2026-12-07T12:00:49Z|tsla|variacao",
+   "data_utc": "2026-12-07T12:00:49Z",
+   "data_brasilia": "2026-12-07 09:00",
+   "id": "tsla",
+   "ticker": "TSLAx",
+   "regra_id": "variacao",
+   "tipo": "variacao",
+   "sentido": "queda",
+   "preco_usd": 372.51,
+   "depois": {
+    "7": {
+     "preco_usd": 354.7,
+     "var_pct": -4.78
+    }
+   }
+  },
+  {
+   "chave": "2026-12-07T12:30:27Z|nvda|variacao",
+   "data_utc": "2026-12-07T12:30:27Z",
+   "data_brasilia": "2026-12-07 09:30",
+   "id": "nvda",
+   "ticker": "NVDAx",
+   "regra_id": "variacao",
+   "tipo": "variacao",
+   "sentido": "queda",
+   "preco_usd": 131.78,
+   "depois": {
+    "7": {
+     "preco_usd": 127.22,
+     "var_pct": -3.46
+    }
+   }
+  },
+  {
+   "chave": "2026-12-07T13:00:35Z|amd|variacao",
+   "data_utc": "2026-12-07T13:00:35Z",
+   "data_brasilia": "2026-12-07 10:00",
+   "id": "amd",
+   "ticker": "AMDx",
+   "regra_id": "variacao",
+   "tipo": "variacao",
+   "sentido": "queda",
+   "preco_usd": 427.88,
+   "depois": {
+    "7": {
+     "preco_usd": 420.37,
+     "var_pct": -1.76
+    }
+   }
+  },
+  {
+   "chave": "2026-12-07T13:15:21Z|ant|variacao",
+   "data_utc": "2026-12-07T13:15:21Z",
+   "data_brasilia": "2026-12-07 10:15",
+   "id": "ant",
+   "ticker": "ANTx",
+   "regra_id": "variacao",
+   "tipo": "variacao",
+   "sentido": "queda",
+   "preco_usd": 118.65,
+   "depois": {
+    "7": {
+     "preco_usd": 117.37,
+     "var_pct": -1.08
+    }
+   }
+  },
+  {
+   "chave": "2026-12-07T14:30:27Z|nvda|preco",
+   "data_utc": "2026-12-07T14:30:27Z",
+   "data_brasilia": "2026-12-07 11:30",
+   "id": "nvda",
+   "ticker": "NVDAx",
+   "regra_id": "preco",
+   "tipo": "ate_pct_acima_de",
+   "sentido": "",
+   "preco_usd": 128.54,
+   "depois": {}
+  },
+  {
+   "chave": "2026-12-07T19:45:25Z|amd|variacao",
+   "data_utc": "2026-12-07T19:45:25Z",
+   "data_brasilia": "2026-12-07 16:45",
+   "id": "amd",
+   "ticker": "AMDx",
+   "regra_id": "variacao",
+   "tipo": "variacao",
+   "sentido": "queda",
+   "preco_usd": 427.31,
+   "depois": {}
+  },
+  {
+   "chave": "2026-12-08T16:45:27Z|nvda|preco",
+   "data_utc": "2026-12-08T16:45:27Z",
+   "data_brasilia": "2026-12-08 13:45",
+   "id": "nvda",
+   "ticker": "NVDAx",
+   "regra_id": "preco",
+   "tipo": "ate_pct_acima_de",
+   "sentido": "",
+   "preco_usd": 129.24,
+   "depois": {}
+  },
+  {
+   "chave": "2026-12-08T19:30:27Z|msft|variacao",
+   "data_utc": "2026-12-08T19:30:27Z",
+   "data_brasilia": "2026-12-08 16:30",
+   "id": "msft",
+   "ticker": "MSFTx",
+   "regra_id": "variacao",
+   "tipo": "variacao",
+   "sentido": "alta",
+   "preco_usd": 475.47,
+   "depois": {}
+  },
+  {
+   "chave": "2026-12-08T21:15:24Z|msft|preco",
+   "data_utc": "2026-12-08T21:15:24Z",
+   "data_brasilia": "2026-12-08 18:15",
+   "id": "msft",
+   "ticker": "MSFTx",
+   "regra_id": "preco",
+   "tipo": "abaixo_de",
+   "sentido": "",
+   "preco_usd": 472.99,
+   "depois": {}
+  },
+  {
+   "chave": "2026-12-09T02:45:25Z|nvda|preco",
+   "data_utc": "2026-12-09T02:45:25Z",
+   "data_brasilia": "2026-12-08 23:45",
+   "id": "nvda",
+   "ticker": "NVDAx",
+   "regra_id": "preco",
+   "tipo": "ate_pct_acima_de",
+   "sentido": "",
+   "preco_usd": 128.51,
+   "depois": {}
+  },
+  {
+   "chave": "2026-12-09T15:00:39Z|btc|variacao",
+   "data_utc": "2026-12-09T15:00:39Z",
+   "data_brasilia": "2026-12-09 12:00",
+   "id": "btc",
+   "ticker": "BTC",
+   "regra_id": "variacao",
+   "tipo": "variacao",
+   "sentido": "alta",
+   "preco_usd": 50653.4,
+   "depois": {}
+  },
+  {
+   "chave": "2026-12-09T15:00:39Z|eth|variacao",
+   "data_utc": "2026-12-09T15:00:39Z",
+   "data_brasilia": "2026-12-09 12:00",
+   "id": "eth",
+   "ticker": "ETH",
+   "regra_id": "variacao",
+   "tipo": "variacao",
+   "sentido": "alta",
+   "preco_usd": 1530.58,
+   "depois": {}
+  },
+  {
+   "chave": "2026-12-10T15:15:26Z|nvda|preco",
+   "data_utc": "2026-12-10T15:15:26Z",
+   "data_brasilia": "2026-12-10 12:15",
+   "id": "nvda",
+   "ticker": "NVDAx",
+   "regra_id": "preco",
+   "tipo": "ate_pct_acima_de",
+   "sentido": "",
+   "preco_usd": 129.14,
+   "depois": {}
+  },
+  {
+   "chave": "2026-12-10T18:00:45Z|nvda|variacao",
+   "data_utc": "2026-12-10T18:00:45Z",
+   "data_brasilia": "2026-12-10 15:00",
+   "id": "nvda",
+   "ticker": "NVDAx",
+   "regra_id": "variacao",
+   "tipo": "variacao",
+   "sentido": "queda",
+   "preco_usd": 126.08,
+   "depois": {}
+  },
+  {
+   "chave": "2026-12-10T18:30:42Z|amd|variacao",
+   "data_utc": "2026-12-10T18:30:42Z",
+   "data_brasilia": "2026-12-10 15:30",
+   "id": "amd",
+   "ticker": "AMDx",
+   "regra_id": "variacao",
+   "tipo": "variacao",
+   "sentido": "queda",
+   "preco_usd": 412.96,
+   "depois": {}
+  },
+  {
+   "chave": "2026-12-10T21:30:30Z|spx|preco",
+   "data_utc": "2026-12-10T21:30:30Z",
+   "data_brasilia": "2026-12-10 18:30",
+   "id": "spx",
+   "ticker": "SPYx",
+   "regra_id": "preco",
+   "tipo": "pct_abaixo_topo",
+   "sentido": "",
+   "preco_usd": 703.58,
+   "depois": {}
+  },
+  {
+   "chave": "2026-12-10T23:00:35Z|btc|variacao",
+   "data_utc": "2026-12-10T23:00:35Z",
+   "data_brasilia": "2026-12-10 20:00",
+   "id": "btc",
+   "ticker": "BTC",
+   "regra_id": "variacao",
+   "tipo": "variacao",
+   "sentido": "queda",
+   "preco_usd": 46826.3,
+   "depois": {}
+  },
+  {
+   "chave": "2026-12-10T23:00:35Z|sol|variacao",
+   "data_utc": "2026-12-10T23:00:35Z",
+   "data_brasilia": "2026-12-10 20:00",
+   "id": "sol",
+   "ticker": "SOL",
+   "regra_id": "variacao",
+   "tipo": "variacao",
+   "sentido": "queda",
+   "preco_usd": 57.81,
+   "depois": {}
+  },
+  {
+   "chave": "2026-12-11T00:30:31Z|googl|preco",
+   "data_utc": "2026-12-11T00:30:31Z",
+   "data_brasilia": "2026-12-10 21:30",
+   "id": "googl",
+   "ticker": "GOOGLx",
+   "regra_id": "preco",
+   "tipo": "abaixo_de",
+   "sentido": "",
+   "preco_usd": 269.36,
+   "depois": {}
+  },
+  {
+   "chave": "2026-12-11T10:45:22Z|googl|preco",
+   "data_utc": "2026-12-11T10:45:22Z",
+   "data_brasilia": "2026-12-11 07:45",
+   "id": "googl",
+   "ticker": "GOOGLx",
+   "regra_id": "preco",
+   "tipo": "abaixo_de",
+   "sentido": "",
+   "preco_usd": 269.83,
+   "depois": {}
+  },
+  {
+   "chave": "2026-12-11T13:15:22Z|spx|preco",
+   "data_utc": "2026-12-11T13:15:22Z",
+   "data_brasilia": "2026-12-11 10:15",
+   "id": "spx",
+   "ticker": "SPYx",
+   "regra_id": "preco",
+   "tipo": "pct_abaixo_topo",
+   "sentido": "",
+   "preco_usd": 703.54,
+   "depois": {}
+  },
+  {
+   "chave": "2026-12-11T16:45:23Z|meta|variacao",
+   "data_utc": "2026-12-11T16:45:23Z",
+   "data_brasilia": "2026-12-11 13:45",
+   "id": "meta",
+   "ticker": "METAx",
+   "regra_id": "variacao",
+   "tipo": "variacao",
+   "sentido": "alta",
+   "preco_usd": 683.16,
+   "depois": {}
+  },
+  {
+   "chave": "2026-12-11T23:15:22Z|googl|preco",
+   "data_utc": "2026-12-11T23:15:22Z",
+   "data_brasilia": "2026-12-11 20:15",
+   "id": "googl",
+   "ticker": "GOOGLx",
+   "regra_id": "preco",
+   "tipo": "abaixo_de",
+   "sentido": "",
+   "preco_usd": 269.9,
+   "depois": {}
+  },
+  {
+   "chave": "2026-12-13T05:30:30Z|nvda|preco",
+   "data_utc": "2026-12-13T05:30:30Z",
+   "data_brasilia": "2026-12-13 02:30",
+   "id": "nvda",
+   "ticker": "NVDAx",
+   "regra_id": "preco",
+   "tipo": "ate_pct_acima_de",
+   "sentido": "",
+   "preco_usd": 128.53,
+   "depois": {}
+  },
+  {
+   "chave": "2026-12-14T10:30:28Z|googl|preco",
+   "data_utc": "2026-12-14T10:30:28Z",
+   "data_brasilia": "2026-12-14 07:30",
+   "id": "googl",
+   "ticker": "GOOGLx",
+   "regra_id": "preco",
+   "tipo": "abaixo_de",
+   "sentido": "",
+   "preco_usd": 269.94,
    "depois": {}
   }
  ]
