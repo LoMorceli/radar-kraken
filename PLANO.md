@@ -24,7 +24,7 @@ Ordem pensada para você ter algo útil já na Etapa 3 (avisos de preço no celu
 
 ## Etapa 2: Gatilhos de preço em código
 - `config/gatilhos.yaml` com uma regra por ativo, partindo dos gatilhos de preço que já estão no painel:
-  - `nvda`: avisar se o preço ficar até 3% acima de US$ 125,53 (mínima de 20/11/2026);
+  - `nvda`: avisar se o preço ficar até 3% acima de US$ 124,99 (mínima da NVDAx na Kraken em 20/11/2026; até 14/12/2026 a referência era US$ 125,53, a mínima da ação na bolsa);
   - `googl`: abaixo de US$ 270; `meta`: abaixo de US$ 580; `msft`: abaixo de US$ 475; `aapl`: abaixo de US$ 320; `amzn`: abaixo de US$ 245;
   - `spx` (SPYx): 10% ou mais abaixo da máxima de 12 meses; `ndx` (QQQx): 20% ou mais abaixo da máxima de 12 meses;
   - todas as criptos: variação de 7% ou mais em 24 horas, para cima ou para baixo;

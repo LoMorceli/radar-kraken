@@ -28,8 +28,8 @@ ativos:
   nvda:
     - id: preco
       tipo: ate_pct_acima_de
-      referencia_usd: 125.53
-      referencia_desc: mínima de 20/11/2026
+      referencia_usd: 124.99
+      referencia_desc: mínima de 20/11/2026 na Kraken
       pct: 3
       gatilho: perto da mínima sem notícia ruim nova
   googl:
