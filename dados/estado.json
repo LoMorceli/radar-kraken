@@ -31,9 +31,9 @@
    "ultimo_aviso_utc": "2026-12-06T23:00:32Z"
   },
   "btc:variacao": {
-   "disparado": false,
-   "disparou_em_utc": "2026-12-10T23:00:35Z",
-   "ultimo_aviso_utc": "2026-12-10T23:00:35Z"
+   "disparado": true,
+   "disparou_em_utc": "2026-12-15T06:30:27Z",
+   "ultimo_aviso_utc": "2026-12-15T06:30:27Z"
   },
   "eth:variacao": {
    "disparado": true,
