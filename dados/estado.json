@@ -21,9 +21,9 @@
    "disparado": false
   },
   "ant:variacao": {
-   "disparado": false,
-   "disparou_em_utc": "2026-12-14T19:00:36Z",
-   "ultimo_aviso_utc": "2026-12-14T19:00:36Z"
+   "disparado": true,
+   "disparou_em_utc": "2026-12-15T16:30:34Z",
+   "ultimo_aviso_utc": "2026-12-15T16:30:34Z"
   },
   "bnb:variacao": {
    "disparado": false,
