@@ -7,8 +7,8 @@
    "disparado": false
   },
   "amd:variacao": {
-   "disparado": false,
-   "disparou_em_utc": "2026-12-16T13:00:37Z",
+   "disparado": true,
+   "disparou_em_utc": "2026-12-16T15:30:29Z",
    "ultimo_aviso_utc": "2026-12-16T13:00:37Z"
   },
   "amzn:preco": {
