@@ -83,9 +83,9 @@
    "ultimo_aviso_utc": "2026-12-17T14:30:29Z"
   },
   "sol:variacao": {
-   "disparado": false,
-   "disparou_em_utc": "2026-12-11T00:00:40Z",
-   "ultimo_aviso_utc": "2026-12-10T23:00:35Z"
+   "disparado": true,
+   "disparou_em_utc": "2026-12-17T16:45:23Z",
+   "ultimo_aviso_utc": "2026-12-17T16:45:23Z"
   },
   "spx:preco": {
    "disparado": false,
