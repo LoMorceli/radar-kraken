@@ -7,7 +7,7 @@
    "disparado": false
   },
   "amd:variacao": {
-   "disparado": true,
+   "disparado": false,
    "disparou_em_utc": "2026-12-17T14:45:27Z",
    "ultimo_aviso_utc": "2026-12-17T14:45:27Z"
   },
@@ -21,7 +21,7 @@
    "disparado": false
   },
   "ant:variacao": {
-   "disparado": true,
+   "disparado": false,
    "disparou_em_utc": "2026-12-17T19:30:37Z",
    "ultimo_aviso_utc": "2026-12-17T19:30:37Z"
   },
@@ -46,7 +46,7 @@
    "ultimo_aviso_utc": "2026-12-14T17:30:36Z"
   },
   "googl:variacao": {
-   "disparado": true,
+   "disparado": false,
    "disparou_em_utc": "2026-12-17T18:45:24Z",
    "ultimo_aviso_utc": "2026-12-17T18:45:24Z"
   },
@@ -80,7 +80,7 @@
    "ultimo_aviso_utc": "2026-12-17T10:15:21Z"
   },
   "nvda:variacao": {
-   "disparado": true,
+   "disparado": false,
    "disparou_em_utc": "2026-12-17T14:30:29Z",
    "ultimo_aviso_utc": "2026-12-17T14:30:29Z"
   },
