@@ -73,9 +73,9 @@
    "disparado": false
   },
   "nvda:preco": {
-   "disparado": false,
-   "disparou_em_utc": "2026-12-13T05:30:30Z",
-   "ultimo_aviso_utc": "2026-12-13T05:30:30Z"
+   "disparado": true,
+   "disparou_em_utc": "2026-12-17T10:15:21Z",
+   "ultimo_aviso_utc": "2026-12-17T10:15:21Z"
   },
   "nvda:variacao": {
    "disparado": false,
