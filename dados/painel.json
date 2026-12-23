@@ -1,6 +1,6 @@
 {
- "atualizado_em_utc": "2026-12-23T02:00:42Z",
- "atualizado_em_brasilia": "2026-12-22T23:00:42-03:00",
+ "atualizado_em_utc": "2026-12-23T02:45:31Z",
+ "atualizado_em_brasilia": "2026-12-22T23:45:31-03:00",
  "fonte": "Kraken (API pública)",
  "endereco": "https://raw.githubusercontent.com/LoMorceli/radar-kraken/main/dados/painel.json",
  "observacao": "Preço e variação vêm da API pública da Kraken. Variação: cripto em 24 horas; ações e ETFs desde o último fechamento de Nova York. spx e ndx são o preço em dólar do SPYx e do QQQx, não pontos do índice. Não é recomendação de investimento.",
@@ -8,23 +8,23 @@
   {
    "id": "btc",
    "ticker": "BTC",
-   "preco_usd": 47179.8,
+   "preco_usd": 46984.0,
    "data_preco": "2026-12-22",
-   "preco_em": "2026-12-23T02:00:42Z",
+   "preco_em": "2026-12-23T02:45:31Z",
    "topo_usd": 126198.1,
    "topo_tipo": "recorde histórico",
    "topo_data": "2025-10-06",
-   "queda_do_topo_pct": 62.6,
+   "queda_do_topo_pct": 62.8,
    "fonte_preco": "Kraken (API pública)",
    "fonte_preco_url": "https://api.kraken.com/0/public/Ticker?pair=XBTUSD",
    "abertura_usd": 47961.0,
    "max_24h_usd": 49500.0,
    "min_24h_usd": 44595.8,
-   "var_dia_pct": 4.77,
+   "var_dia_pct": 4.33,
    "var_ref_usd": 45032.6,
    "var_ref_em": "2026-12-22T02:00:00Z",
    "var_ref_desc": "em 24 horas",
-   "var_7d_pct": 7.3,
+   "var_7d_pct": 6.8,
    "historico_30d": [
     [
      "2026-11-24",
@@ -144,7 +144,7 @@
     ],
     [
      "2026-12-23",
-     47179.8
+     46984.0
     ]
    ],
    "gatilhos_disparados": [],
@@ -162,23 +162,23 @@
   {
    "id": "eth",
    "ticker": "ETH",
-   "preco_usd": 1523.44,
+   "preco_usd": 1513.37,
    "data_preco": "2026-12-22",
-   "preco_em": "2026-12-23T02:00:42Z",
+   "preco_em": "2026-12-23T02:45:31Z",
    "topo_usd": 4956.01,
    "topo_tipo": "recorde histórico",
    "topo_data": "2025-08-24",
-   "queda_do_topo_pct": 69.3,
+   "queda_do_topo_pct": 69.5,
    "fonte_preco": "Kraken (API pública)",
    "fonte_preco_url": "https://api.kraken.com/0/public/Ticker?pair=ETHUSD",
    "abertura_usd": 1544.75,
    "max_24h_usd": 1584.77,
    "min_24h_usd": 1445.28,
-   "var_dia_pct": 2.48,
+   "var_dia_pct": 1.81,
    "var_ref_usd": 1486.53,
    "var_ref_em": "2026-12-22T02:00:00Z",
    "var_ref_desc": "em 24 horas",
-   "var_7d_pct": 12.1,
+   "var_7d_pct": 11.4,
    "historico_30d": [
     [
      "2026-11-24",
@@ -298,7 +298,7 @@
     ],
     [
      "2026-12-23",
-     1523.44
+     1513.37
     ]
    ],
    "gatilhos_disparados": [],
@@ -316,23 +316,23 @@
   {
    "id": "sol",
    "ticker": "SOL",
-   "preco_usd": 58.79,
+   "preco_usd": 58.39,
    "data_preco": "2026-12-22",
-   "preco_em": "2026-12-23T02:00:42Z",
+   "preco_em": "2026-12-23T02:45:31Z",
    "topo_usd": 296.0,
    "topo_tipo": "recorde histórico",
    "topo_data": "2025-01-19",
-   "queda_do_topo_pct": 80.1,
+   "queda_do_topo_pct": 80.3,
    "fonte_preco": "Kraken (API pública)",
    "fonte_preco_url": "https://api.kraken.com/0/public/Ticker?pair=SOLUSD",
    "abertura_usd": 60.37,
    "max_24h_usd": 62.44,
    "min_24h_usd": 56.41,
-   "var_dia_pct": 2.14,
+   "var_dia_pct": 1.44,
    "var_ref_usd": 57.56,
    "var_ref_em": "2026-12-22T02:00:00Z",
    "var_ref_desc": "em 24 horas",
-   "var_7d_pct": 8.6,
+   "var_7d_pct": 7.8,
    "historico_30d": [
     [
      "2026-11-24",
@@ -452,7 +452,7 @@
     ],
     [
      "2026-12-23",
-     58.79
+     58.39
     ]
    ],
    "gatilhos_disparados": [],
@@ -470,23 +470,23 @@
   {
    "id": "xrp",
    "ticker": "XRP",
-   "preco_usd": 0.76702,
+   "preco_usd": 0.76143,
    "data_preco": "2026-12-22",
-   "preco_em": "2026-12-23T02:00:42Z",
+   "preco_em": "2026-12-23T02:45:31Z",
    "topo_usd": 3.6645,
    "topo_tipo": "recorde histórico",
    "topo_data": "2025-07-18",
-   "queda_do_topo_pct": 79.1,
+   "queda_do_topo_pct": 79.2,
    "fonte_preco": "Kraken (API pública)",
    "fonte_preco_url": "https://api.kraken.com/0/public/Ticker?pair=XRPUSD",
    "abertura_usd": 0.77855,
    "max_24h_usd": 0.8,
    "min_24h_usd": 0.73432,
-   "var_dia_pct": 2.09,
+   "var_dia_pct": 1.35,
    "var_ref_usd": 0.7513,
    "var_ref_em": "2026-12-22T02:00:00Z",
    "var_ref_desc": "em 24 horas",
-   "var_7d_pct": 4.7,
+   "var_7d_pct": 3.9,
    "historico_30d": [
     [
      "2026-11-24",
@@ -606,7 +606,7 @@
     ],
     [
      "2026-12-23",
-     0.76702
+     0.76143
     ]
    ],
    "gatilhos_disparados": [],
@@ -624,23 +624,23 @@
   {
    "id": "bnb",
    "ticker": "BNB",
-   "preco_usd": 453.19,
+   "preco_usd": 449.15,
    "data_preco": "2026-12-22",
-   "preco_em": "2026-12-23T02:00:42Z",
+   "preco_em": "2026-12-23T02:45:31Z",
    "topo_usd": 1375.0,
    "topo_tipo": "recorde histórico",
    "topo_data": "2025-10-13",
-   "queda_do_topo_pct": 67.0,
+   "queda_do_topo_pct": 67.3,
    "fonte_preco": "Kraken (API pública)",
    "fonte_preco_url": "https://api.kraken.com/0/public/Ticker?pair=BNBUSD",
    "abertura_usd": 460.96,
    "max_24h_usd": 471.19,
    "min_24h_usd": 435.8,
-   "var_dia_pct": 2.67,
+   "var_dia_pct": 1.75,
    "var_ref_usd": 441.41,
    "var_ref_em": "2026-12-22T02:00:00Z",
    "var_ref_desc": "em 24 horas",
-   "var_7d_pct": 5.5,
+   "var_7d_pct": 4.5,
    "historico_30d": [
     [
      "2026-11-24",
@@ -760,7 +760,7 @@
     ],
     [
      "2026-12-23",
-     453.19
+     449.15
     ]
    ],
    "gatilhos_disparados": [],
@@ -778,23 +778,23 @@
   {
    "id": "nvda",
    "ticker": "NVDAx",
-   "preco_usd": 134.32,
+   "preco_usd": 133.66,
    "data_preco": "2026-12-22",
-   "preco_em": "2026-12-23T02:00:42Z",
+   "preco_em": "2026-12-23T02:45:31Z",
    "topo_usd": 242.96,
    "topo_tipo": "máxima de 12 meses",
    "topo_data": "2026-10-06",
-   "queda_do_topo_pct": 44.7,
+   "queda_do_topo_pct": 45.0,
    "fonte_preco": "Kraken (API pública)",
    "fonte_preco_url": "https://api.kraken.com/0/public/Ticker?pair=NVDAx%2FUSD&asset_class=tokenized_asset",
    "abertura_usd": 136.22,
-   "max_24h_usd": 141.84,
-   "min_24h_usd": 133.25,
-   "var_dia_pct": -0.46,
+   "max_24h_usd": 141.65,
+   "min_24h_usd": 132.63,
+   "var_dia_pct": -0.95,
    "var_ref_usd": 134.94,
    "var_ref_em": "2026-12-22T21:00:00Z",
    "var_ref_desc": "desde o fechamento de Nova York",
-   "var_7d_pct": 7.4,
+   "var_7d_pct": 6.9,
    "historico_30d": [
     [
      "2026-11-24",
@@ -914,7 +914,7 @@
     ],
     [
      "2026-12-23",
-     134.32
+     133.66
     ]
    ],
    "gatilhos_disparados": [],
@@ -924,7 +924,7 @@
      "tipo": "ate_pct_acima_de",
      "disparou": false,
      "limite_usd": 128.7397,
-     "falta_pct": 4.15,
+     "falta_pct": 3.68,
      "motivo": null
     },
     {
@@ -940,23 +940,23 @@
   {
    "id": "amd",
    "ticker": "AMDx",
-   "preco_usd": 478.03,
+   "preco_usd": 468.47,
    "data_preco": "2026-12-22",
-   "preco_em": "2026-12-23T02:00:42Z",
+   "preco_em": "2026-12-23T02:45:31Z",
    "topo_usd": 657.25,
    "topo_tipo": "máxima de 12 meses",
    "topo_data": "2026-10-06",
-   "queda_do_topo_pct": 27.3,
+   "queda_do_topo_pct": 28.7,
    "fonte_preco": "Kraken (API pública)",
    "fonte_preco_url": "https://api.kraken.com/0/public/Ticker?pair=AMDx%2FUSD&asset_class=tokenized_asset",
    "abertura_usd": 478.71,
    "max_24h_usd": 500.25,
    "min_24h_usd": 463.5,
-   "var_dia_pct": 0.74,
+   "var_dia_pct": -1.27,
    "var_ref_usd": 474.51,
    "var_ref_em": "2026-12-22T21:00:00Z",
    "var_ref_desc": "desde o fechamento de Nova York",
-   "var_7d_pct": 4.5,
+   "var_7d_pct": 2.4,
    "historico_30d": [
     [
      "2026-11-24",
@@ -1076,7 +1076,7 @@
     ],
     [
      "2026-12-23",
-     478.03
+     468.47
     ]
    ],
    "gatilhos_disparados": [],
@@ -1094,23 +1094,23 @@
   {
    "id": "googl",
    "ticker": "GOOGLx",
-   "preco_usd": 290.46,
+   "preco_usd": 289.32,
    "data_preco": "2026-12-22",
-   "preco_em": "2026-12-23T02:00:42Z",
+   "preco_em": "2026-12-23T02:45:31Z",
    "topo_usd": 407.64,
    "topo_tipo": "máxima de 12 meses",
    "topo_data": "2026-05-18",
-   "queda_do_topo_pct": 28.7,
+   "queda_do_topo_pct": 29.0,
    "fonte_preco": "Kraken (API pública)",
    "fonte_preco_url": "https://api.kraken.com/0/public/Ticker?pair=GOOGLx%2FUSD&asset_class=tokenized_asset",
    "abertura_usd": 291.44,
    "max_24h_usd": 292.19,
    "min_24h_usd": 286.64,
-   "var_dia_pct": 0.21,
+   "var_dia_pct": -0.19,
    "var_ref_usd": 289.86,
    "var_ref_em": "2026-12-22T21:00:00Z",
    "var_ref_desc": "desde o fechamento de Nova York",
-   "var_7d_pct": 8.8,
+   "var_7d_pct": 8.4,
    "historico_30d": [
     [
      "2026-11-24",
@@ -1230,7 +1230,7 @@
     ],
     [
      "2026-12-23",
-     290.46
+     289.32
     ]
    ],
    "gatilhos_disparados": [],
@@ -1240,7 +1240,7 @@
      "tipo": "abaixo_de",
      "disparou": false,
      "limite_usd": 270.0,
-     "falta_pct": 7.04,
+     "falta_pct": 6.68,
      "motivo": null
     },
     {
@@ -1258,7 +1258,7 @@
    "ticker": "METAx",
    "preco_usd": 734.17,
    "data_preco": "2026-12-22",
-   "preco_em": "2026-12-23T02:00:42Z",
+   "preco_em": "2026-12-23T02:45:31Z",
    "topo_usd": 779.57,
    "topo_tipo": "máxima de 12 meses",
    "topo_data": "2026-09-25",
@@ -1418,23 +1418,23 @@
   {
    "id": "msft",
    "ticker": "MSFTx",
-   "preco_usd": 466.17,
+   "preco_usd": 456.58,
    "data_preco": "2026-12-22",
-   "preco_em": "2026-12-23T02:00:42Z",
+   "preco_em": "2026-12-23T02:45:31Z",
    "topo_usd": 566.16,
    "topo_tipo": "máxima de 12 meses",
    "topo_data": "2026-10-28",
-   "queda_do_topo_pct": 17.7,
+   "queda_do_topo_pct": 19.4,
    "fonte_preco": "Kraken (API pública)",
    "fonte_preco_url": "https://api.kraken.com/0/public/Ticker?pair=MSFTx%2FUSD&asset_class=tokenized_asset",
    "abertura_usd": 458.27,
    "max_24h_usd": 466.17,
    "min_24h_usd": 455.88,
-   "var_dia_pct": 1.9,
+   "var_dia_pct": -0.2,
    "var_ref_usd": 457.5,
    "var_ref_em": "2026-12-22T21:00:00Z",
    "var_ref_desc": "desde o fechamento de Nova York",
-   "var_7d_pct": 9.6,
+   "var_7d_pct": 7.3,
    "historico_30d": [
     [
      "2026-11-24",
@@ -1554,7 +1554,7 @@
     ],
     [
      "2026-12-23",
-     466.17
+     456.58
     ]
    ],
    "gatilhos_disparados": [
@@ -1566,8 +1566,8 @@
      "tipo": "abaixo_de",
      "disparou": true,
      "limite_usd": 475.0,
-     "falta_pct": -1.89,
-     "motivo": "MSFTx a US$ 466,17, abaixo de US$ 475,00 (1,9% abaixo do limite). Gatilho: abaixo de US$ 475 (cerca de 15% abaixo da máxima) sem notícia ruim própria. Preço da Kraken em 22/12/2026, 23:00 (Brasília). Confira as notícias antes de decidir. Não é recomendação de investimento."
+     "falta_pct": -4.03,
+     "motivo": "MSFTx a US$ 456,58, abaixo de US$ 475,00 (4,0% abaixo do limite). Gatilho: abaixo de US$ 475 (cerca de 15% abaixo da máxima) sem notícia ruim própria. Preço da Kraken em 22/12/2026, 23:45 (Brasília). Confira as notícias antes de decidir. Não é recomendação de investimento."
     },
     {
      "regra": "variacao",
@@ -1582,9 +1582,9 @@
   {
    "id": "aapl",
    "ticker": "AAPLx",
-   "preco_usd": 340.51,
+   "preco_usd": 340.38,
    "data_preco": "2026-12-22",
-   "preco_em": "2026-12-23T02:00:42Z",
+   "preco_em": "2026-12-23T02:45:31Z",
    "topo_usd": 360.99,
    "topo_tipo": "máxima de 12 meses",
    "topo_data": "2026-11-29",
@@ -1593,12 +1593,12 @@
    "fonte_preco_url": "https://api.kraken.com/0/public/Ticker?pair=AAPLx%2FUSD&asset_class=tokenized_asset",
    "abertura_usd": 341.11,
    "max_24h_usd": 345.23,
-   "min_24h_usd": 340.51,
-   "var_dia_pct": -0.22,
+   "min_24h_usd": 340.25,
+   "var_dia_pct": -0.26,
    "var_ref_usd": 341.26,
    "var_ref_em": "2026-12-22T21:00:00Z",
    "var_ref_desc": "desde o fechamento de Nova York",
-   "var_7d_pct": 4.2,
+   "var_7d_pct": 4.1,
    "historico_30d": [
     [
      "2026-11-24",
@@ -1718,7 +1718,7 @@
     ],
     [
      "2026-12-23",
-     340.51
+     340.38
     ]
    ],
    "gatilhos_disparados": [],
@@ -1728,7 +1728,7 @@
      "tipo": "abaixo_de",
      "disparou": false,
      "limite_usd": 320.0,
-     "falta_pct": 6.02,
+     "falta_pct": 5.99,
      "motivo": null
     },
     {
@@ -1744,9 +1744,9 @@
   {
    "id": "amzn",
    "ticker": "AMZNx",
-   "preco_usd": 272.05,
+   "preco_usd": 272.16,
    "data_preco": "2026-12-22",
-   "preco_em": "2026-12-23T02:00:42Z",
+   "preco_em": "2026-12-23T02:45:31Z",
    "topo_usd": 286.41,
    "topo_tipo": "máxima de 12 meses",
    "topo_data": "2026-08-03",
@@ -1756,7 +1756,7 @@
    "abertura_usd": 273.17,
    "max_24h_usd": 273.46,
    "min_24h_usd": 268.04,
-   "var_dia_pct": -0.11,
+   "var_dia_pct": -0.07,
    "var_ref_usd": 272.36,
    "var_ref_em": "2026-12-22T21:00:00Z",
    "var_ref_desc": "desde o fechamento de Nova York",
@@ -1880,7 +1880,7 @@
     ],
     [
      "2026-12-23",
-     272.05
+     272.16
     ]
    ],
    "gatilhos_disparados": [],
@@ -1890,7 +1890,7 @@
      "tipo": "abaixo_de",
      "disparou": false,
      "limite_usd": 245.0,
-     "falta_pct": 9.94,
+     "falta_pct": 9.98,
      "motivo": null
     },
     {
@@ -1906,23 +1906,23 @@
   {
    "id": "tsla",
    "ticker": "TSLAx",
-   "preco_usd": 390.41,
+   "preco_usd": 389.61,
    "data_preco": "2026-12-22",
-   "preco_em": "2026-12-23T02:00:42Z",
+   "preco_em": "2026-12-23T02:45:31Z",
    "topo_usd": 488.43,
    "topo_tipo": "máxima de 12 meses",
    "topo_data": "2025-12-26",
-   "queda_do_topo_pct": 20.1,
+   "queda_do_topo_pct": 20.2,
    "fonte_preco": "Kraken (API pública)",
    "fonte_preco_url": "https://api.kraken.com/0/public/Ticker?pair=TSLAx%2FUSD&asset_class=tokenized_asset",
    "abertura_usd": 392.51,
    "max_24h_usd": 393.47,
    "min_24h_usd": 382.91,
-   "var_dia_pct": -0.33,
+   "var_dia_pct": -0.53,
    "var_ref_usd": 391.7,
    "var_ref_em": "2026-12-22T21:00:00Z",
    "var_ref_desc": "desde o fechamento de Nova York",
-   "var_7d_pct": 7.0,
+   "var_7d_pct": 6.8,
    "historico_30d": [
     [
      "2026-11-24",
@@ -2042,7 +2042,7 @@
     ],
     [
      "2026-12-23",
-     390.41
+     389.61
     ]
    ],
    "gatilhos_disparados": [],
@@ -2060,23 +2060,23 @@
   {
    "id": "spx",
    "ticker": "SPYx",
-   "preco_usd": 727.29,
+   "preco_usd": 726.48,
    "data_preco": "2026-12-22",
-   "preco_em": "2026-12-23T02:00:42Z",
+   "preco_em": "2026-12-23T02:45:31Z",
    "topo_usd": 780.01,
    "topo_tipo": "máxima de 12 meses",
    "topo_data": "2026-10-12",
-   "queda_do_topo_pct": 6.8,
+   "queda_do_topo_pct": 6.9,
    "fonte_preco": "Kraken (API pública)",
    "fonte_preco_url": "https://api.kraken.com/0/public/Ticker?pair=SPYx%2FUSD&asset_class=tokenized_asset",
    "abertura_usd": 729.26,
    "max_24h_usd": 732.5,
    "min_24h_usd": 724.63,
-   "var_dia_pct": -0.16,
+   "var_dia_pct": -0.27,
    "var_ref_usd": 728.48,
    "var_ref_em": "2026-12-22T21:00:00Z",
    "var_ref_desc": "desde o fechamento de Nova York",
-   "var_7d_pct": 4.5,
+   "var_7d_pct": 4.4,
    "historico_30d": [
     [
      "2026-11-24",
@@ -2196,7 +2196,7 @@
     ],
     [
      "2026-12-23",
-     727.29
+     726.48
     ]
    ],
    "gatilhos_disparados": [],
@@ -2206,7 +2206,7 @@
      "tipo": "pct_abaixo_topo",
      "disparou": false,
      "limite_usd": 702.009,
-     "falta_pct": 3.48,
+     "falta_pct": 3.37,
      "motivo": null
     },
     {
@@ -2222,23 +2222,23 @@
   {
    "id": "ndx",
    "ticker": "QQQx",
-   "preco_usd": 667.24,
+   "preco_usd": 664.68,
    "data_preco": "2026-12-22",
-   "preco_em": "2026-12-23T02:00:42Z",
+   "preco_em": "2026-12-23T02:45:31Z",
    "topo_usd": 761.87,
    "topo_tipo": "máxima de 12 meses",
    "topo_data": "2026-10-06",
-   "queda_do_topo_pct": 12.4,
+   "queda_do_topo_pct": 12.8,
    "fonte_preco": "Kraken (API pública)",
    "fonte_preco_url": "https://api.kraken.com/0/public/Ticker?pair=QQQx%2FUSD&asset_class=tokenized_asset",
    "abertura_usd": 670.62,
-   "max_24h_usd": 677.82,
+   "max_24h_usd": 677.4,
    "min_24h_usd": 663.25,
-   "var_dia_pct": -0.32,
+   "var_dia_pct": -0.7,
    "var_ref_usd": 669.37,
    "var_ref_em": "2026-12-22T21:00:00Z",
    "var_ref_desc": "desde o fechamento de Nova York",
-   "var_7d_pct": 4.2,
+   "var_7d_pct": 3.8,
    "historico_30d": [
     [
      "2026-11-24",
@@ -2358,7 +2358,7 @@
     ],
     [
      "2026-12-23",
-     667.24
+     664.68
     ]
    ],
    "gatilhos_disparados": [],
@@ -2368,7 +2368,7 @@
      "tipo": "pct_abaixo_topo",
      "disparou": false,
      "limite_usd": 609.496,
-     "falta_pct": 8.65,
+     "falta_pct": 8.3,
      "motivo": null
     },
     {
@@ -2384,23 +2384,23 @@
   {
    "id": "ant",
    "ticker": "ANTx",
-   "preco_usd": 139.13,
+   "preco_usd": 137.6,
    "data_preco": "2026-12-22",
-   "preco_em": "2026-12-23T02:00:42Z",
+   "preco_em": "2026-12-23T02:45:31Z",
    "topo_usd": 159.11,
    "topo_tipo": "máxima desde a estreia na bolsa",
    "topo_data": "2026-12-18",
-   "queda_do_topo_pct": 12.6,
+   "queda_do_topo_pct": 13.5,
    "fonte_preco": "Kraken (API pública)",
    "fonte_preco_url": "https://api.kraken.com/0/public/Ticker?pair=ANTx%2FUSD&asset_class=tokenized_asset",
    "abertura_usd": 139.39,
    "max_24h_usd": 147.9,
    "min_24h_usd": 135.27,
-   "var_dia_pct": 0.89,
+   "var_dia_pct": -0.22,
    "var_ref_usd": 137.9,
    "var_ref_em": "2026-12-22T21:00:00Z",
    "var_ref_desc": "desde o fechamento de Nova York",
-   "var_7d_pct": 4.5,
+   "var_7d_pct": 3.3,
    "historico_30d": [
     [
      "2026-11-24",
@@ -2520,7 +2520,7 @@
     ],
     [
      "2026-12-23",
-     139.13
+     137.6
     ]
    ],
    "gatilhos_disparados": [],
@@ -2530,7 +2530,7 @@
      "tipo": "pct_abaixo_topo",
      "disparou": false,
      "limite_usd": 127.288,
-     "falta_pct": 8.51,
+     "falta_pct": 7.49,
      "motivo": null
     },
     {
