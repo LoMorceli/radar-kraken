@@ -103,7 +103,7 @@
    "ultimo_aviso_utc": "2026-12-14T14:45:35Z"
   },
   "xrp:variacao": {
-   "disparado": true,
+   "disparado": false,
    "disparou_em_utc": "2026-12-24T15:00:41Z",
    "ultimo_aviso_utc": "2026-12-24T15:00:41Z"
   }
